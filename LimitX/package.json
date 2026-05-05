@@ -1,0 +1,22 @@
+{
+  "name": "rate-limiter",
+  "version": "1.0.0",
+  "description": "Rate Limiter library with Token Bucket, Sliding Window, Fixed Window & Leaky Bucket. Cloudflare Workers compatible.",
+  "main": "src/rateLimiter.js",
+  "scripts": {
+    "test": "node tests/rateLimiter.test.js",
+    "start": "node examples/server.js",
+    "dev": "nodemon examples/server.js",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["rate-limiter", "cloudflare", "workers", "token-bucket", "sliding-window"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "wrangler": "^3.0.0"
+  }
+}
